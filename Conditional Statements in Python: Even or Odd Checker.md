@@ -21,3 +21,4 @@ else:
 <img width="537" height="320" alt="Screenshot 2026-12-12 134912" src="https://github.com/user-attachments/assets/863bad45-06c8-4d5d-8dd2-176a4b84cb96" />
 
 ## Result
+Thus, a Python program to check whether a given number is even or odd using `if...else` conditional statements and the modulo operator (`%`) was written and executed successfully, and the output was verified.
